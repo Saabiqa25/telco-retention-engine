@@ -1,0 +1,4 @@
+Scenario,Capacity,Contacts,Success Rate,Offer Cost ($),Intervention Cost ($),Expected Retained Margin ($),Expected Net Value ($),Retained Margin / Contact ($),Net Value / Contact ($),ROI %
+Conservative,150,0,0.15,45.0,0.0,0.0,0.0,0.0,0.0,0.0
+Base Case,250,250,0.25,35.0,12500.0,25528.83,13028.83,102.12,52.12,104.23
+Optimistic,350,350,0.35,25.0,12250.0,85906.45,73656.45,245.45,210.45,601.28

@@ -1,0 +1,3 @@
+Pipeline,Brier Score,ECE
+Logistic Regression (Uncalibrated),0.1668,0.1458
+Logistic Regression (Calibrated sigmoid),0.1378,0.0175

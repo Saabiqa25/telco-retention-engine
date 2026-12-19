@@ -1,0 +1,16 @@
+{
+  "customers_evaluated": 1409,
+  "customers_contacted": 250,
+  "capacity_limit": 250,
+  "capacity_utilization_pct": 100.0,
+  "total_intervention_cost": 12500.0,
+  "expected_gross_retained_margin": 25777.57,
+  "expected_net_retention_value": 13277.57,
+  "retained_margin_per_contact": 103.11,
+  "net_value_per_contact": 53.11,
+  "roi_pct": 106.22,
+  "actual_churners_captured": 167,
+  "operating_threshold": 0.45,
+  "policy": "economic_ranking",
+  "threshold_selected_on": "validation"
+}

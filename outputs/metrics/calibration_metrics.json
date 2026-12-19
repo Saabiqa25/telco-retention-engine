@@ -1,0 +1,138 @@
+{
+  "model_name": "Logistic Regression",
+  "selected_is_calibrated": true,
+  "uncalibrated": {
+    "brier_score": 0.1668,
+    "ece": 0.1458,
+    "n_bins": 10,
+    "table": [
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.022899272305505328,
+        "empirical_churn_rate": 0.02127659574468085,
+        "absolute_gap": 0.0016226765608244771
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.06230680289826617,
+        "empirical_churn_rate": 0.02127659574468085,
+        "absolute_gap": 0.041030207153585324
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.12517692576687076,
+        "empirical_churn_rate": 0.05673758865248227,
+        "absolute_gap": 0.06843933711438849
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.2230478050372365,
+        "empirical_churn_rate": 0.12056737588652482,
+        "absolute_gap": 0.10248042915071169
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.335617792524488,
+        "empirical_churn_rate": 0.14893617021276595,
+        "absolute_gap": 0.18668162231172203
+      },
+      {
+        "count": 140,
+        "mean_predicted_probability": 0.4399586217755254,
+        "empirical_churn_rate": 0.19285714285714287,
+        "absolute_gap": 0.24710147891838255
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.5617793200465139,
+        "empirical_churn_rate": 0.3049645390070922,
+        "absolute_gap": 0.2568147810394217
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.6835896792519799,
+        "empirical_churn_rate": 0.4326241134751773,
+        "absolute_gap": 0.25096556577680257
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.7888086733068057,
+        "empirical_churn_rate": 0.6170212765957447,
+        "absolute_gap": 0.17178739671106102
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.8698578676931351,
+        "empirical_churn_rate": 0.7375886524822695,
+        "absolute_gap": 0.13226921521086565
+      }
+    ]
+  },
+  "calibrated": {
+    "brier_score": 0.1378,
+    "ece": 0.0175,
+    "n_bins": 10,
+    "table": [
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.008468727587501128,
+        "empirical_churn_rate": 0.02127659574468085,
+        "absolute_gap": 0.012807868157179722
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.02329763367479531,
+        "empirical_churn_rate": 0.02127659574468085,
+        "absolute_gap": 0.002021037930114461
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.048567057082576554,
+        "empirical_churn_rate": 0.05673758865248227,
+        "absolute_gap": 0.008170531569905715
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.09308256352121959,
+        "empirical_churn_rate": 0.12056737588652482,
+        "absolute_gap": 0.027484812365305228
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.15306951974583874,
+        "empirical_churn_rate": 0.14893617021276595,
+        "absolute_gap": 0.004133349533072789
+      },
+      {
+        "count": 140,
+        "mean_predicted_probability": 0.22131943409065824,
+        "empirical_churn_rate": 0.18571428571428572,
+        "absolute_gap": 0.03560514837637252
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.31872422888367347,
+        "empirical_churn_rate": 0.3120567375886525,
+        "absolute_gap": 0.0066674912950209775
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.44453672448640547,
+        "empirical_churn_rate": 0.425531914893617,
+        "absolute_gap": 0.01900480959278844
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.5836912155017139,
+        "empirical_churn_rate": 0.624113475177305,
+        "absolute_gap": 0.0404222596755911
+      },
+      {
+        "count": 141,
+        "mean_predicted_probability": 0.7191854227904338,
+        "empirical_churn_rate": 0.7375886524822695,
+        "absolute_gap": 0.01840322969183561
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+Policy,Contacts,Capacity Util %,Actual Churners Hit,Contact Precision,Churn Recall,Lift at Capacity,Intervention Cost ($),Expected Retained Margin ($),Expected Net Value ($),Retained Margin / Contact ($),Net Value / Contact ($),ROI %
+Policy 0: No Intervention,0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Policy 1: Random Outreach,250,100.0,70,0.28,0.1872,1.0549,12500.0,9190.66,-3309.34,36.76,-13.24,-26.47
+Policy 2: Business Rule (Heuristic),173,69.2,114,0.659,0.3048,2.4826,8650.0,17289.57,8639.57,99.94,49.94,99.88
+Policy 3: Churn Risk Prioritization,250,100.0,172,0.688,0.4599,2.592,12500.0,24805.6,12305.6,99.22,49.22,98.44
+Policy 4: Economic Value Maximization,250,100.0,163,0.652,0.4358,2.4563,12500.0,25788.93,13288.93,103.16,53.16,106.31

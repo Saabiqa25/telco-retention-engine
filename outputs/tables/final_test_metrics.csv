@@ -1,0 +1,2 @@
+roc_auc,pr_auc,brier_score,threshold,precision,recall,f1,true_negatives,false_positives,false_negatives,true_positives,top_k,top_k_churners_captured,top_k_precision,top_k_recall,top_k_lift
+0.8418,0.6344,0.138,0.5,0.6581,0.5455,0.5965,929,106,170,204,250,172,0.688,0.4599,2.592

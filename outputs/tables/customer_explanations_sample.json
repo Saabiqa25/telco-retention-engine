@@ -1,0 +1,710 @@
+[
+  {
+    "customerID": "1400-MMYXY",
+    "churn_probability": 0.8186642589382886,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 3,
+        "reference_value": 29.0,
+        "probability_contribution": 0.20822379069986163,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 105.9,
+        "reference_value": 70.4,
+        "probability_contribution": 0.049690557996697304,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.036883741903698475,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.028513153618537346,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.022257898734319714,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "OnlineBackup",
+        "display_feature": "Onlinebackup",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.023535368426599312,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 334.65,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.016415411214878217,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.012931063437314427,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "Partner",
+        "display_feature": "Partner",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.007195420005737807,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "8884-ADFVN",
+    "churn_probability": 0.8202857114155491,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 7,
+        "reference_value": 29.0,
+        "probability_contribution": 0.16991560195998034,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 101.95,
+        "reference_value": 70.4,
+        "probability_contribution": 0.0434505025420866,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.036602429423566285,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.028452696873840888,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.02206295885564047,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.012764170036510425,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 700.85,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.010742590398861607,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "Partner",
+        "display_feature": "Partner",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.007138526657923805,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "6023-YEBUP",
+    "churn_probability": 0.8174692945223885,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 3,
+        "reference_value": 29.0,
+        "probability_contribution": 0.21024734263308098,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 100.95,
+        "reference_value": 70.4,
+        "probability_contribution": 0.042424038099875716,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.0371227788176236,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.02245232239117778,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 329.95,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.016639161817442294,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.012935679686048362,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "4587-VVTOX",
+    "churn_probability": 0.780400325133437,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 6,
+        "reference_value": 29.0,
+        "probability_contribution": 0.19878131395560417,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 105.3,
+        "reference_value": 70.4,
+        "probability_contribution": 0.05545855493957541,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.04222254545037685,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.025693917469469252,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "gender",
+        "display_feature": "Gender",
+        "customer_value": "Female",
+        "reference_value": "Male",
+        "probability_contribution": 0.008001002186491135,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "OnlineBackup",
+        "display_feature": "Onlinebackup",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.027189836876913454,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 545.2,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.015368013268349023,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.014944037719611947,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "Partner",
+        "display_feature": "Partner",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.008343813070582407,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "9221-OTIVJ",
+    "churn_probability": 0.7820192600903048,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 14,
+        "reference_value": 29.0,
+        "probability_contribution": 0.1215346100052368,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 104.85,
+        "reference_value": 70.4,
+        "probability_contribution": 0.05454296842677775,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.04233875677461574,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.03254744474408444,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.025577055293232953,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "OnlineBackup",
+        "display_feature": "Onlinebackup",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.027082032875546336,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.014853609512866184,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "6861-XWTWQ",
+    "churn_probability": 0.816256867704373,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 7,
+        "reference_value": 29.0,
+        "probability_contribution": 0.17204635259664158,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 99.25,
+        "reference_value": 70.4,
+        "probability_contribution": 0.04009464070975288,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.037201799856248385,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.028917455013642956,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.02243152413731042,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.012989469762987538,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 665.45,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.011484703114883033,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "Partner",
+        "display_feature": "Partner",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.007261093813731301,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "3292-PBZEJ",
+    "churn_probability": 0.7264095400230508,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 11,
+        "reference_value": 29.0,
+        "probability_contribution": 0.166250075902723,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 111.4,
+        "reference_value": 70.4,
+        "probability_contribution": 0.07483300446025942,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.048499511946062834,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.037648598909546194,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.029529969269554535,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "TechSupport",
+        "display_feature": "Tech Support",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.07125063751567806,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "OnlineBackup",
+        "display_feature": "Onlinebackup",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.03172839479413092,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.017339951970019363,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 1183.05,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.00427093670887535,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "5178-LMXOP",
+    "churn_probability": 0.8489004099951435,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 1,
+        "reference_value": 29.0,
+        "probability_contribution": 0.20687712373608325,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.031930210575184304,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 95.1,
+        "reference_value": 70.4,
+        "probability_contribution": 0.02931602643885045,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "SeniorCitizen",
+        "display_feature": "Senior Citizen Status",
+        "customer_value": 1,
+        "reference_value": 0,
+        "probability_contribution": 0.024861164102250144,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.0191475654727995,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 95.1,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.01721015139730875,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "Partner",
+        "display_feature": "Partner",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.006249495922406978,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "2027-FECZV",
+    "churn_probability": 0.7533939983216262,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 12,
+        "reference_value": 29.0,
+        "probability_contribution": 0.14950076056666683,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 106.7,
+        "reference_value": 70.4,
+        "probability_contribution": 0.06218230857243745,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.0457493870778618,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.027848002375299497,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "OnlineBackup",
+        "display_feature": "Onlinebackup",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.029573484188517796,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "DeviceProtection",
+        "display_feature": "Deviceprotection",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": -0.016220899030262137,
+        "direction": "reduces risk"
+      },
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 1253.9,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.002571857701601621,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  },
+  {
+    "customerID": "9057-SIHCH",
+    "churn_probability": 0.8310467268624698,
+    "risk_increasing_features": [
+      {
+        "feature": "tenure",
+        "display_feature": "Customer Tenure",
+        "customer_value": 3,
+        "reference_value": 29.0,
+        "probability_contribution": 0.20185859996381716,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MultipleLines",
+        "display_feature": "Multiplelines",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.03500919725732565,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "display_feature": "Monthly Charges",
+        "customer_value": 96.6,
+        "reference_value": 70.4,
+        "probability_contribution": 0.03399322886527012,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "StreamingMovies",
+        "display_feature": "Streamingmovies",
+        "customer_value": "Yes",
+        "reference_value": "No",
+        "probability_contribution": 0.021101717226003847,
+        "direction": "increases risk"
+      },
+      {
+        "feature": "gender",
+        "display_feature": "Gender",
+        "customer_value": "Female",
+        "reference_value": "Male",
+        "probability_contribution": 0.006575703432319835,
+        "direction": "increases risk"
+      }
+    ],
+    "risk_reducing_features": [
+      {
+        "feature": "TotalCharges",
+        "display_feature": "Total Charges",
+        "customer_value": 291.9,
+        "reference_value": 1380.1,
+        "probability_contribution": -0.016160999578977875,
+        "direction": "reduces risk"
+      }
+    ],
+    "method": "One-feature-at-a-time model perturbation relative to a training reference profile",
+    "disclaimer": "Predictive, observational explanation; feature contributions are not causal treatment effects."
+  }
+]

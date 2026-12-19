@@ -1,0 +1,20 @@
+Policy,Contacts,Capacity Util %,Actual Churners Hit,Contact Precision,Churn Recall,Lift at Capacity,Intervention Cost ($),Expected Retained Margin ($),Expected Net Value ($),Retained Margin / Contact ($),Net Value / Contact ($),ROI %,Threshold,Eligible Above Threshold
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.05,1049
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.1,894
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.15,783
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.2,671
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.25,587
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.3,514
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.35,452
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.4,404
+Economic Value Maximization,250,100.0,168,0.672,0.4492,2.5317,12500.0,26081.6,13581.6,104.33,54.33,108.65,0.45,348
+Economic Value Maximization,250,100.0,172,0.688,0.4599,2.592,12500.0,25962.63,13462.63,103.85,53.85,107.7,0.5,290
+Economic Value Maximization,250,100.0,175,0.7,0.4679,2.6372,12500.0,25644.47,13144.47,102.58,52.58,105.16,0.55,258
+Economic Value Maximization,189,75.6,137,0.7249,0.3663,2.7309,9450.0,20248.58,10798.58,107.14,57.14,114.27,0.6,192
+Economic Value Maximization,135,54.0,99,0.7333,0.2647,2.7627,6750.0,15083.77,8333.77,111.73,61.73,123.46,0.65,136
+Economic Value Maximization,84,33.6,61,0.7262,0.1631,2.7358,4200.0,9901.4,5701.4,117.87,67.87,135.75,0.7,84
+Economic Value Maximization,38,15.2,34,0.8947,0.0909,3.3708,1900.0,4878.65,2978.65,128.39,78.39,156.77,0.75,38
+Economic Value Maximization,8,3.2,7,0.875,0.0187,3.2965,400.0,1113.12,713.12,139.14,89.14,178.28,0.8,8
+Economic Value Maximization,0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.85,0
+Economic Value Maximization,0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0
+Economic Value Maximization,0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.95,0

@@ -1,0 +1,9 @@
+{
+  "initial_rows": 7043,
+  "final_rows": 7043,
+  "duplicates_dropped": 0,
+  "blank_total_charges_found": 11,
+  "tenure_zero_imputed_to_zero": 11,
+  "remaining_total_charges_nan_for_pipeline_imputer": 0,
+  "churn_rate": 0.2653698707936959
+}

@@ -1,0 +1,10 @@
+# Reproducible analytical environment used for the regenerated model/artifacts in this package.
+# Streamlit is pinned as the target UI runtime; it was not installable in the offline build container.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+joblib==1.5.3
+matplotlib==3.10.8
+streamlit==1.49.0
+pytest==9.0.2

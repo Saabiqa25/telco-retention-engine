@@ -1,0 +1,5 @@
+model_name,calibrated,calibration_method,roc_auc,pr_auc,brier_score,ece,diagnostic_precision,diagnostic_recall,diagnostic_f1,selected_operating_threshold,contacts_at_operating_point,precision_at_operating_point,recall_at_operating_point,expected_net_value_validation,retained_margin_per_contact_validation,roi_validation_pct,selection_rank
+Logistic Regression,True,sigmoid,0.8361,0.6439,0.1378,0.0175,0.6724,0.5214,0.5873,0.45,250,0.672,0.4492,13581.6,104.33,108.65,1
+Gradient Boosting,True,sigmoid,0.8399,0.645,0.137,0.0232,0.6782,0.4733,0.5575,0.35,250,0.668,0.4465,13536.05,104.14,108.29,2
+Random Forest,True,sigmoid,0.8388,0.6407,0.1368,0.0184,0.6667,0.5615,0.6096,0.4,250,0.696,0.4652,13109.68,102.44,104.88,3
+Hist Gradient Boosting,True,sigmoid,0.8386,0.6447,0.1377,0.022,0.68,0.4545,0.5449,0.35,250,0.676,0.4519,12807.93,101.23,102.46,4
